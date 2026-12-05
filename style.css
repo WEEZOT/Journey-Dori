@@ -1,0 +1,30 @@
+:root{--bg:#faf7f2;--fg:#2a2622;--muted:#7a7068;--accent:#c2562d;--line:#e4ddd2;--card:#fff}
+:root[data-theme=dark]{--bg:#161412;--fg:#ece6dd;--muted:#9a9187;--accent:#e8845a;--line:#2e2a26;--card:#1e1b18}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#161412;--fg:#ece6dd;--muted:#9a9187;--accent:#e8845a;--line:#2e2a26;--card:#1e1b18}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.7 Inter,system-ui,sans-serif}
+main,.site-header,footer{max-width:720px;margin:0 auto;padding:0 16px}
+.site-header{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px}
+.brand{font-family:Fraunces,serif;font-weight:600;font-size:1.2rem;color:var(--fg);text-decoration:none}
+#theme{background:none;border:1px solid var(--line);color:var(--fg);border-radius:50%;width:36px;height:36px;cursor:pointer;font-size:1rem}
+a{color:var(--accent)}
+.hero{padding:48px 0 32px}
+.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;margin:0}
+h1,h2,h3{font-family:Fraunces,serif;line-height:1.2}
+.hero h1{font-size:clamp(2rem,6vw,3rem);margin:.3em 0}
+.lead{color:var(--muted);font-size:1.1rem}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{border:1px solid var(--line);background:none;color:var(--fg);padding:4px 14px;border-radius:99px;cursor:pointer;font:inherit;font-size:.85rem}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.timeline{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--line)}
+.timeline li{position:relative;margin-bottom:28px}
+.timeline li::before{content:"";position:absolute;left:-29px;top:10px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.timeline a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;color:inherit;text-decoration:none;transition:transform .15s}
+.timeline a.card:hover{transform:translateY(-2px)}
+.meta{color:var(--muted);font-size:.85rem}
+.card h2{margin:.2em 0;font-size:1.3rem}
+.card p{margin:.3em 0 0;color:var(--muted)}
+.post h1{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:.2em}
+.post img{max-width:100%;border-radius:10px}
+.post blockquote{margin:1.2em 0;padding-left:16px;border-left:3px solid var(--accent);color:var(--muted)}
+footer{color:var(--muted);font-size:.85rem;padding-top:40px;padding-bottom:40px}
